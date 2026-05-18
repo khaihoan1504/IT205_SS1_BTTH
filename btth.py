@@ -1,0 +1,35 @@
+import random
+
+print("--- HỆ THỐNG TIẾP NHẬN BỆNH NHÂN ---")
+name = input("Nhập tên bệnh nhân: ")
+gender = input("Giới tính: ")
+yob_str = input("Năm sinh: ")
+phone = input("Số điện thoại: ")
+email = input("Email: ")
+symptoms = input("Triệu chứng ban đầu: ")
+fee_str = input("Chi phí khám dự kiến: ")
+
+yob = int(yob_str)
+fee = float(fee_str)
+
+random_num = random.randint(100, 999) 
+patient_id = "BN" + str(yob) + str(random_num)
+
+print("\n--- KIỂM TRA KIỂU DỮ LIỆU HỆ THỐNG ---")
+print(f"Mã BN: {type(patient_id)}")
+print(f"Tên: {type(name)} | Năm sinh: {type(yob)}")
+print(f"Chi phí: {type(fee)}")
+
+print("\n" + "="*30)
+print("       THẺ BỆNH NHÂN")
+print("="*30)
+print(f"MÃ SỐ       : {patient_id}")
+print(f"HỌ VÀ TÊN   : {name}")
+print(f"GIỚI TÍNH   : {gender}")
+print(f"NĂM SINH    : {yob}")
+print(f"SỐ ĐT       : {phone}")
+print(f"EMAIL       : {email}")
+print(f"TRIỆU CHỨNG : {symptoms}")
+print(f"CHI PHÍ     : {fee:,} VNĐ") 
+print("="*30)
+print("Dữ liệu hợp lệ. Sẵn sàng lưu trữ!")
